@@ -1,31 +1,37 @@
-![Krish Mehan — I make my own luck. Mumbai / Chennai.](./assets/ace.svg)
+![Krish Mehan — Founder, Researcher, Engineer](./assets/orbit.svg)
 
-I’m **Krish Mehan**. I’m a founder at [Erchomai](https://erchomai.xyz), a **Research Consultant at WorldQuant** and an AI/ML student at **VIT Chennai**. [Find me on LinkedIn ↗](https://www.linkedin.com/in/krishmehan)
+**Co-founder at [Erchomai](https://erchomai.xyz)** &nbsp; / &nbsp; **Research Consultant at WorldQuant** &nbsp; / &nbsp; AI & ML at VIT Chennai
 
-At Erchomai, we build software to help teams test their assumptions about how a business works. [Ultron](https://github.com/Mr-McSizzle/ultron/blob/main/repository.py) keeps track of each hypothesis and the predictions that follow from it, so you can go back and check what you got right.
+## Erchomai
 
-## Give a fruit fly a drone’s eye view.
+I want to know where a business will break while there’s still time to do something about it.
 
-That’s how I’d introduce **[CHIMERA](https://github.com/Mr-McSizzle/chimera)**. I recorded flights in a drone simulator, fed the footage through a model of a fruit fly’s visual system and tested whether it could pick up an approaching obstacle.
+At Erchomai, we build software that compares how a company expects to operate with what its records show. Take a supplier who delivers less than they bill for. The invoice alone can look fine. The discrepancy shows up when you match it against the order and the stock that actually arrived.
 
-My favourite result is **0 out of 8**. The first detector missed every approach. It also raised zero false alarms. That second number looks fantastic until you see the first.
+Then comes the part I care about most. **Could we have seen it coming?** Our [Ultron code](https://github.com/Mr-McSizzle/ultron/blob/main/repository.py) records what we think is happening and what we predict will happen next. That gives us something specific to check when the next set of records comes in.
 
-You can replay the flights, inspect the neural activity and see [what failed and what changed](https://github.com/Mr-McSizzle/chimera#what-was-demonstrated).
+## Selected builds
 
-## Four more places to start
+**[AlphaForge](https://github.com/Mr-McSizzle/AlphaForge) &nbsp; / &nbsp; Quantitative finance**  
+My independent backtesting workbench. Write a trading rule, run it against historical prices and see how much of the edge survives trading costs. The backend, PostgreSQL and Redis run together through Docker Compose.
 
-| Project | The question behind it |
-| --- | --- |
-| [Ultron](https://github.com/Mr-McSizzle/ultron/blob/main/repository.py) | Can we record exactly what we predicted about a business before we know how things turned out? |
-| [AlphaForge](https://github.com/Mr-McSizzle/AlphaForge) | How much of a trading strategy’s edge survives transaction costs? |
-| [Autonomous Battery Sentinel](https://github.com/Mr-McSizzle/Autonomous-Battery-Sentinel) | Can we catch signs of a battery fault in simulated race car telemetry? |
-| [SatQuery AI](https://github.com/Mr-McSizzle/satellite-ai) | What can you learn about a place by asking questions directly about its satellite imagery? |
+**[CHIMERA](https://github.com/Mr-McSizzle/chimera) &nbsp; / &nbsp; Computational neuroscience**  
+I gave a model of a fruit fly’s visual system a drone’s eye view. I replayed simulated flights, held 2,884 internal states fixed and measured how the rest of the network responded. [Replay the experiments](https://github.com/Mr-McSizzle/chimera#explore-the-laboratory) in the Three.js lab.
 
-<details>
-<summary><strong>More experiments</strong></summary>
+**[Autonomous Battery Sentinel](https://github.com/Mr-McSizzle/Autonomous-Battery-Sentinel) &nbsp; / &nbsp; Motorsport**  
+A Python pipeline that flags anomalies and forecasts battery degradation from simulated Formula SAE telemetry. **First place in Formulathon’s Electrical Track.**
+
+**[SatQuery AI](https://github.com/Mr-McSizzle/satellite-ai) &nbsp; / &nbsp; Earth observation**  
+A workspace for asking follow-up questions about satellite images and inspecting the analysis behind each answer. **Selected at VIT’s internal Smart India Hackathon.**
+
+<details><summary><strong>More from the archive</strong></summary>
 
 - **Simulation and robotics** &nbsp; [Inceptico](https://github.com/Mr-McSizzle/studio) · [ResQNetOS](https://github.com/Mr-McSizzle/resqnetOS)
 - **Health and biology** &nbsp; [PulmoAI](https://github.com/Mr-McSizzle/pulmoai) · [NeuroScan Edge](https://github.com/Mr-McSizzle/radiology-triage) · [ColonyGuard](https://github.com/Mr-McSizzle/colonyguard)
-- **Also on the shelf** &nbsp; [SatQuery VLM](https://github.com/Mr-McSizzle/vlm) · [SanctuaryOS](https://github.com/Mr-McSizzle/sanctuaryOS) · [RupeeForge](https://github.com/Mr-McSizzle/rupee-forge) · [Pluto](https://github.com/Mr-McSizzle/Pluto)
+- **Other projects** &nbsp; [SatQuery VLM](https://github.com/Mr-McSizzle/vlm) · [SanctuaryOS](https://github.com/Mr-McSizzle/sanctuaryOS) · [RupeeForge](https://github.com/Mr-McSizzle/rupee-forge) · [Pluto](https://github.com/Mr-McSizzle/Pluto)
 
 </details>
+
+---
+
+[**28 public repositories**](https://github.com/Mr-McSizzle?tab=repositories) &nbsp; · &nbsp; 244 contributions over the past year as of 29 Dec 2026 &nbsp; · &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/krishmehan)
